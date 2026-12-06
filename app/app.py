@@ -2,8 +2,7 @@ import streamlit as st
 import joblib
 
 # Load model
-model = joblib.load("../models/house_price_model.pkl")
-
+model = joblib.load("models/house_price_model.pkl")
 # App title
 st.title("House Price Prediction System")
 
